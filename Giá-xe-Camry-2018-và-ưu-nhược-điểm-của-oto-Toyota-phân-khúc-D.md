@@ -1,4 +1,3 @@
-**# Giá xe Camry 2018 và ưu nhược điểm của oto Toyota phân khúc D**
 ## **Giá xe Camry 2018 tại đại lý Toyota Lý Thường Kiệt**
 **[giá xe Camry](http://toyotalythuongkiet.com.vn/chu_de/camry-2-5q-toyota-camry)** 2018 đang là chủ đề hot của những người yêu xe khi giảm mạnh để trực tiếp cạnh tranh với các thương hiệu khác. Mặc dù ra mắt trên thị trường đã lâu, song _**xe Camry**_ vẫn chưa thực sự bứt phá về doanh số trong khi một số đối thủ đang ngày càng hoàn thiện và được ưa chuộng hơn. Chính vì vậy thế hệ mới được giới thiệu đến khách hàng là một bước tiến lớn, đánh dấu sự trở lại mới mẻ để khẳng định lại vị thế của _**oto Toyota**_ phân khúc D.
 
